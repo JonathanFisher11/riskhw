@@ -1,7 +1,7 @@
 import os
 import random
 from collections import namedtuple
-from collections import queue
+from collections import deque
 import matplotlib.pyplot as plt
 import matplotlib.patches as patches
 from matplotlib.path import Path
